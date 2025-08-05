@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+
+@plugin "flowbite/plugin";
+
+@source "../node_modules/flowbite";
+
+@theme {
+    --navy: #0A065D;
+   
+}
+header {
+  background-image: url('assets/header\ img.jpg'); 
+  background-size: contain;              
+  background-position: center center;  
+  background-repeat: no-repeat;        
+  height: 100vh;
+  position: relative;
+}
